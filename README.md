@@ -47,6 +47,7 @@ secop2-pipeline/
 │   └── modelo_prorrogas.ipynb        # Red neuronal y métricas de clasificación
 ├── tests/                  # Pruebas automáticas (pytest), sin conexión a la API
 ├── docs/GUIA.md            # Guía detallada del código y de las decisiones
+├── docs/SOPORTES_MONITORIA.md  # Reporte de entregables y soportes (también en PDF)
 ├── data/
 │   ├── raw/                # Datos crudos (no se versionan)
 │   └── processed/          # Datos procesados de salida (no se versionan)
